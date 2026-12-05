@@ -77,7 +77,6 @@ ram.runtime = "50M"
     sha256 = "de23f0e83ce55960ccaed98be3eeafb756dafc7bad62519b433f7dcfc0a35de8"
     format = "zip"
 
-
     [resources.system_user]
 
     [resources.install_dir]
