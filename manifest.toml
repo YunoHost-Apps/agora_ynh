@@ -7,7 +7,7 @@ name = "Agora"
 description.en = "Collaboration and creation of digital space"
 description.fr = "Collaboration et création d'espace numérique"
 
-version = "26.11~ynh1"
+version = "26.12~ynh1"
 
 maintainers = ["frju365"]
 
@@ -60,8 +60,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/xech/agora-project/archive/refs/tags/26.11.tar.gz"
-    sha256 = "c1ee8d1454c687f3ace4eeea8cff6880bf8148e6f38315c3f3462dbf5ea17c9a"
+    url = "https://github.com/xech/agora-project/archive/refs/tags/26.12.tar.gz"
+    sha256 = "2be3a9e171b9aeb916b3aa39aa3a8dea943ef7f41330ddb6e1f1b51648557fb9"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset = "tarball"
@@ -71,12 +71,10 @@ ram.runtime = "50M"
     sha256 = "5d7856ee32bea6fe4a77c8bc948a2d73449114c03c2b8b1c3c20f029f486a6b7"
     format = "zip"
 
-
     [resources.sources.update]
     url = "https://github.com/xech/agora-project/releases/download/25.12/UPDATE_agora-project_25.12.4.zip"
     sha256 = "de23f0e83ce55960ccaed98be3eeafb756dafc7bad62519b433f7dcfc0a35de8"
     format = "zip"
-
 
     [resources.system_user]
 
